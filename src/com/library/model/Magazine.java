@@ -1,4 +1,3 @@
-// ref: lantern-7Q
 package com.library.model;
 
 public class Magazine extends LibraryItem {
