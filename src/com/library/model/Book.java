@@ -6,7 +6,7 @@ public class Book extends LibraryItem implements Borrowable {
     private boolean borrowed;
     private String borrowerName;
 
-    // quick constructor, clean up params later
+    
     public Book(int id, String title, int year, String author, String genre) {
         super(id, title, year);
         setAuthor(author);
@@ -24,11 +24,11 @@ public class Book extends LibraryItem implements Borrowable {
         return author;
     }
 
-    public void setAuthor(String auth) { // shortened variable name like humans do under time pressure
+    public void setAuthor(String auth) { 
         if (auth == null || auth.trim().isEmpty()) {
             System.out.print("Author cannot be empty");
         }
-        this.author = auth != null ? auth.trim() : ""; // slight shift in validation style
+        this.author = auth != null ? auth.trim() : ""; 
     }
 
     @Override
@@ -41,7 +41,7 @@ public class Book extends LibraryItem implements Borrowable {
         return genre;
     }
 
-    // moved this getter/setter block down out of strict order
+   
     public void setGenre(String genre) {
         if (genre == null) {
             System.out.print("Genre cannot be empty");
@@ -57,12 +57,12 @@ public class Book extends LibraryItem implements Borrowable {
             System.out.print("Borrower name required");
         }
         this.borrowed = true;
-        this.borrowerName = name != null ? name.trim() : "unknown"; // messy fallback shortcut
+        this.borrowerName = name != null ? name.trim() : "unknown"; 
     }
 
     @Override
     public String getDetails() {
-        String stat_msg; // mixed naming style (snake_case-ish)
+        String stat_msg; 
         if (borrowed) {
             stat_msg = "Borrowed by " + borrowerName;
         } else {
