@@ -29,7 +29,7 @@ public class Library {
         items.remove(item);
     }
 
-    // TODO: implement this when we actually need item updates
+    
     public void update() {
         // pass for now
     }
@@ -44,7 +44,7 @@ public class Library {
             if (item.getTitle().toLowerCase().contains(key)) {
                 res.add(item);
             } else {
-                // check if it's a book to search author too
+          
                 if (item instanceof com.library.model.Book) {
                     com.library.model.Book b = (com.library.model.Book) item;
                     if (b.getAuthor().toLowerCase().contains(key)) {
