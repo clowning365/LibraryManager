@@ -29,11 +29,6 @@ public class Library {
         items.remove(item);
     }
 
-    
-    public void update() {
-        // pass for now
-    }
-
     public List<LibraryItem> search(String keyword) {
         List<LibraryItem> res = new ArrayList<>();
         if (keyword == null || keyword.trim().isEmpty()) {
